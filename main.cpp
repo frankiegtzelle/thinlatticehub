@@ -46,11 +46,24 @@ void shift_left() {
     (void)shifted;
 }
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int vivid_maple();
-extern "C" void silver_orbit();
-extern "C" void verdant_thorn();
-extern "C" void serene_thicket();
-extern "C" void ivory_crescent();
+extern "C" void cobalt_quartz();
+extern "C" void golden_quartz();
+extern "C" void still_beacon();
+extern "C" void placid_signal();
 
 int main() {
     sum_evens();
@@ -59,9 +72,11 @@ int main() {
     text_contains();
     sum_range();
     shift_left();
-    silver_orbit();
-    verdant_thorn();
-    serene_thicket();
-    ivory_crescent();
+    merge_text();
+    small_factorial();
+    cobalt_quartz();
+    golden_quartz();
+    still_beacon();
+    placid_signal();
     return vivid_maple();
 }
