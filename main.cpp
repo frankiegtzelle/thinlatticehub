@@ -34,18 +34,34 @@ void text_contains() {
     (void)found;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int vivid_maple();
-extern "C" void cobalt_fjord();
-extern "C" void verdant_orbit();
-extern "C" void ivory_meadow();
+extern "C" void silver_orbit();
+extern "C" void verdant_thorn();
+extern "C" void serene_thicket();
+extern "C" void ivory_crescent();
 
 int main() {
     sum_evens();
     midpoint_value();
     half_value();
     text_contains();
-    cobalt_fjord();
-    verdant_orbit();
-    ivory_meadow();
+    sum_range();
+    shift_left();
+    silver_orbit();
+    verdant_thorn();
+    serene_thicket();
+    ivory_crescent();
     return vivid_maple();
 }
